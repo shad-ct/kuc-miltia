@@ -1,0 +1,14 @@
+.class public abstract synthetic Landroidx/webkit/internal/ApiHelperForM$$ExternalSyntheticApiModelOutline4;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+
+# direct methods
+.method public static bridge synthetic m(Landroid/webkit/WebMessagePort;Landroid/webkit/WebMessagePort$WebMessageCallback;)V
+    .locals 0
+
+    .line 0
+    invoke-virtual {p0, p1}, Landroid/webkit/WebMessagePort;->setWebMessageCallback(Landroid/webkit/WebMessagePort$WebMessageCallback;)V
+
+    return-void
+.end method

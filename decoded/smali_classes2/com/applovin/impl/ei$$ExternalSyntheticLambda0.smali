@@ -1,0 +1,41 @@
+.class public final synthetic Lcom/applovin/impl/ei$$ExternalSyntheticLambda0;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Lcom/applovin/impl/m8;
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()[Lcom/applovin/impl/i8;
+    .locals 1
+
+    .line 0
+    invoke-static {}, Lcom/applovin/impl/ei;->$r8$lambda$r6accB9PJ3SlFAGQtmc_CbTDXFQ()[Lcom/applovin/impl/i8;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public synthetic a(Landroid/net/Uri;Ljava/util/Map;)[Lcom/applovin/impl/i8;
+    .locals 0
+
+    .line 0
+    invoke-static {p0, p1, p2}, Lcom/applovin/impl/m8$-CC;->$default$a(Lcom/applovin/impl/m8;Landroid/net/Uri;Ljava/util/Map;)[Lcom/applovin/impl/i8;
+
+    move-result-object p1
+
+    return-object p1
+.end method
